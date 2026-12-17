@@ -4,21 +4,42 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Fut Resenha</title>
-    <link rel="stylesheet" href="style.css"> 
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <main>
-        <h1>Fut resenha </h1>
+        <h1>Fut Resenha</h1>
+
         <div id="tempo">10:00</div>
-        <div class = "botoes"></div>
-        <button id="btnIniciar">Iniciar</button>
-        <button id="btnPausar">Pausar </button>
-        <button id="btnZerar">Zerar</button>
-        <div>
-            <main>
-                <script src="script.js"></script>
-            </main>
+
+        <div class="ajuste">
+            <input type="number" id="inputMinutos" value="10" min="1">
+            <span>min</span>
         </div>
-    </main>   
+
+        <div class="atalhos">
+            <button class="atalho" data-min="5">5</button>
+            <button class="atalho" data-min="7">7</button>
+            <button class="atalho" data-min="10">10</button>
+            <button class="atalho" data-min="15">15</button>
+        </div>
+
+        <div class="botoes">
+            <button id="btnPlay">Iniciar</button>
+            <button id="btnZerar">Zerar</button>
+        </div>
+
+        <section id="jogadores">
+            <h2>Jogadores</h2>
+            <div class="form-jogador">
+                <input type="text" id="inputNome" placeholder="Nome do jogador">
+                <label><input type="checkbox" id="checkGoleiro"> Goleiro</label>
+                <button id="btnAdicionar">Adicionar</button>
+            </div>
+            <ul id="listaJogadores"></ul>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
 </body>
 </html>

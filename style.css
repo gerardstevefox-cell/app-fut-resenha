@@ -7,7 +7,7 @@ body {
 }
 
 main {
-    padding: 24px  16px;
+    padding: 24px 16px;
 }
 
 #tempo {
@@ -22,10 +22,100 @@ main {
     gap: 12px;
 }
 
-button{
+button {
     font-size: 1.4em;
     padding: 16px;
     border: none;
     border-radius: 12px;
     cursor: pointer;
+}
+
+/* ---------- Ajuste do timerzin ---------- */
+.ajuste {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 16px;
+    font-size: 1.4rem;
+}
+
+#inputMinutos {
+    width: 90px;
+    font-size: 1.6rem;
+    text-align: center;
+    padding: 10px;
+    border: none;
+    border-radius: 12px;
+}
+
+.atalhos {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 24px;
+}
+
+.atalho {
+    flex: 1;
+    max-width: 80px;
+    font-size: 1.2rem;
+    padding: 12px;
+}
+
+#btnPlay {
+    background: #f1c40f;
+    font-weight: bold;
+    font-size: 1.8rem;
+    padding: 22px;
+}
+
+.acabou {
+    color: #f1c40f;
+    animation: piscar 1s infinite;
+}
+
+@keyframes piscar {
+    50% { opacity: 0.3; }
+}
+
+/* ---------- Jogadores ---------- */
+section {
+    margin-top: 40px;
+}
+
+.form-jogador {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+input[type="text"] {
+    font-size: 1.2rem;
+    padding: 14px;
+    border: none;
+    border-radius: 12px;
+}
+
+#listaJogadores {
+    list-style: none;
+    padding: 0;
+    margin-top: 24px;
+}
+
+#listaJogadores li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.15);
+    padding: 12px 16px;
+    border-radius: 12px;
+    margin-bottom: 8px;
+}
+
+.btn-remover {
+    background: #c0392b;
+    color: white;
+    font-size: 1rem;
+    padding: 8px 12px;
 }
